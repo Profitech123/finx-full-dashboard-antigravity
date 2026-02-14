@@ -1,0 +1,61 @@
+
+> my-v0-project@0.1.0 start
+> next start
+
+   ▲ Next.js 15.5.10
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.0.105:3000
+
+ ✓ Starting...
+ ✓ Ready in 160ms
+[31m[auth][error][0m UntrustedHost: Host must be trusted. URL was: http://localhost:8888/api/auth/session. Read more at https://errors.authjs.dev#untrustedhost
+    at /Users/elio/Downloads/fork-of-fin-x-smart-crm-5-august-2025/.next/server/middleware.js:416:51382
+    at hk (/Users/elio/Downloads/fork-of-fin-x-smart-crm-5-august-2025/.next/server/middleware.js:416:54077)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[31m[auth][error][0m UntrustedHost: Host must be trusted. URL was: http://localhost:8888/api/auth/session. Read more at https://errors.authjs.dev#untrustedhost
+    at /Users/elio/Downloads/fork-of-fin-x-smart-crm-5-august-2025/.next/server/chunks/30.js:425:51325
+    at fv (/Users/elio/Downloads/fork-of-fin-x-smart-crm-5-august-2025/.next/server/chunks/30.js:425:53992)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+ ⨯ TypeError: a[d] is not a function
+    at Object.c [as require] (.next/server/webpack-runtime.js:1:142) {
+  digest: '1864740592'
+}
+TypeError: a[d] is not a function
+    at Object.c [as require] (.next/server/webpack-runtime.js:1:142)
+ ⨯ TypeError: a[d] is not a function
+    at Object.c [as require] (.next/server/webpack-runtime.js:1:142)
+ ⨯ TypeError: a[d] is not a function
+    at Object.c [as require] (.next/server/webpack-runtime.js:1:142)
+[31m[auth][error][0m UntrustedHost: Host must be trusted. URL was: http://localhost:8888/api/auth/session. Read more at https://errors.authjs.dev#untrustedhost
+    at /Users/elio/Downloads/fork-of-fin-x-smart-crm-5-august-2025/.next/server/middleware.js:416:51382
+    at hk (/Users/elio/Downloads/fork-of-fin-x-smart-crm-5-august-2025/.next/server/middleware.js:416:54077)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[31m[auth][error][0m UntrustedHost: Host must be trusted. URL was: http://localhost:8888/api/auth/session. Read more at https://errors.authjs.dev#untrustedhost
+    at /Users/elio/Downloads/fork-of-fin-x-smart-crm-5-august-2025/.next/server/middleware.js:416:51382
+    at hk (/Users/elio/Downloads/fork-of-fin-x-smart-crm-5-august-2025/.next/server/middleware.js:416:54077)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[31m[auth][error][0m UntrustedHost: Host must be trusted. URL was: http://localhost:8888/api/auth/session. Read more at https://errors.authjs.dev#untrustedhost
+    at /Users/elio/Downloads/fork-of-fin-x-smart-crm-5-august-2025/.next/server/chunks/30.js:425:51325
+    at fv (/Users/elio/Downloads/fork-of-fin-x-smart-crm-5-august-2025/.next/server/chunks/30.js:425:53992)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[31m[auth][error][0m UntrustedHost: Host must be trusted. URL was: http://localhost:8888/api/auth/session. Read more at https://errors.authjs.dev#untrustedhost
+    at /Users/elio/Downloads/fork-of-fin-x-smart-crm-5-august-2025/.next/server/chunks/30.js:425:51325
+    at fv (/Users/elio/Downloads/fork-of-fin-x-smart-crm-5-august-2025/.next/server/chunks/30.js:425:53992)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+---------------------------------------------------
+DEBUG: Dashboard API Request
+DEBUG: Session Provider: Found
+DEBUG: Session User: undefined
+---------------------------------------------------
+[31m[auth][error][0m UntrustedHost: Host must be trusted. URL was: http://localhost:8888/api/auth/session. Read more at https://errors.authjs.dev#untrustedhost
+    at /Users/elio/Downloads/fork-of-fin-x-smart-crm-5-august-2025/.next/server/chunks/30.js:425:51325
+    at fv (/Users/elio/Downloads/fork-of-fin-x-smart-crm-5-august-2025/.next/server/chunks/30.js:425:53992)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[31m[auth][error][0m UntrustedHost: Host must be trusted. URL was: http://localhost:8888/api/auth/session. Read more at https://errors.authjs.dev#untrustedhost
+    at /Users/elio/Downloads/fork-of-fin-x-smart-crm-5-august-2025/.next/server/chunks/30.js:425:51325
+    at fv (/Users/elio/Downloads/fork-of-fin-x-smart-crm-5-august-2025/.next/server/chunks/30.js:425:53992)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[31m[auth][error][0m UntrustedHost: Host must be trusted. URL was: http://localhost:8888/api/auth/session. Read more at https://errors.authjs.dev#untrustedhost
+    at /Users/elio/Downloads/fork-of-fin-x-smart-crm-5-august-2025/.next/server/chunks/30.js:425:51325
+    at fv (/Users/elio/Downloads/fork-of-fin-x-smart-crm-5-august-2025/.next/server/chunks/30.js:425:53992)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)

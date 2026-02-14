@@ -1,0 +1,18 @@
+
+> my-v0-project@0.1.0 dev
+> next dev -H 0.0.0.0 -p 8888
+
+   ▲ Next.js 15.5.10
+   - Local:        http://localhost:8888
+   - Network:      http://0.0.0.0:8888
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 1525ms
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 550ms (243 modules)
+ ○ Compiling /login ...
+ ✓ Compiled /login in 4.3s (1310 modules)
+ GET /login 200 in 4737ms
+ ✓ Compiled in 490ms (395 modules)
+ ✓ Compiled in 127ms (395 modules)
